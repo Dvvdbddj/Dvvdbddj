@@ -1,4 +1,4 @@
-# 💫 About Me
+# About Me
 Étudiant à **Epitech** et développeur **Full-Stack**, je me spécialise dans le développement d'applications web modernes avec **TypeScript** et la gestion de **bases de données**. Fortement intéressé par la **cybersécurité**, j'accorde une attention particulière à la fiabilité et à la sécurisation de mes architectures.
 
 ## 🌐 Socials
