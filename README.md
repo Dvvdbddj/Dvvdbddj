@@ -1,5 +1,9 @@
 # About Me
-Étudiant à **Epitech** et développeur **Full-Stack**, je me spécialise dans le développement d'applications web modernes avec **TypeScript** et la gestion de **bases de données**. Fortement intéressé par la **cybersécurité**, j'accorde une attention particulière à la fiabilité et à la sécurisation de mes architectures.
+I'm a student at Epitech and a Full-Stack developer. I build modern web applications with TypeScript, backed by a strong practice of algorithms and database management.
+I'm passionate about cybersecurity, and I focus on the reliability and security of my architectures from the very start of the design process.
+
+### 🚀 EpiProjet - Currently working on
+An encrypted password manager in TypeScript (AES-256-GCM, PBKDF2).
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-m-89a605278/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.maurer@epitech.eu)
